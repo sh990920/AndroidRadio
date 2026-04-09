@@ -1,0 +1,50 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace 'com.example.radiopreset'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.example.radiopreset"
+        minSdk 23
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+    // ✅ 필수: 플레이어 코어
+    implementation "androidx.media3:media3-exoplayer:1.4.1"
+    // ✅ 필수: 백그라운드/미디어 세션
+    implementation "androidx.media3:media3-session:1.4.1"
+    // ✅ 필수: HLS(m3u8) 재생 지원
+    implementation "androidx.media3:media3-exoplayer-hls:1.4.1"
+    // ✅ 필수: 네트워크 데이터 소스
+    implementation "androidx.media3:media3-datasource:1.4.1"
+    // ✅ API로 스트림 URL 받아오기
+    implementation "com.squareup.okhttp3:okhttp:4.12.0"
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="대기 중"
+        android:textSize="18sp"
+        android:paddingBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnKbs1fm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KBS 1FM"/>
+
+    <Button
+        android:id="@+id/btnMbcFm4u"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MBC FM4U"
+        android:layout_marginTop="8dp"/>
+
+    <Button
+        android:id="@+id/btnSbsPower"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SBS 파워FM"
+        android:layout_marginTop="8dp"/>
+
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="정지"
+        android:layout_marginTop="16dp"/>
+</LinearLayout>
